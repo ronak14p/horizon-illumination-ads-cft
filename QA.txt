@@ -1,0 +1,41 @@
+Avon Labs Research · Verification receipt · 2026-12-26
+Two offline Tectonic builds matched by cmp. Zero warnings or box diagnostics.
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "horizon-illumination-holographic-bulk-reconstruction-ads-cft.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `horizon-illumination-holographic-bulk-reconstruction-ads-cft.log` (13.865234375 KiB)
+note: Writing `horizon-illumination-holographic-bulk-reconstruction-ads-cft.pdf` (310.134765625 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+checking horizon-illumination-holographic-bulk-reconstruction-ads-cft.pdf
+PDF Version: 1.5
+File is not encrypted
+File is not linearized
+No syntax or stream encoding errors found; the file may still contain
+errors that qpdf cannot detect
+Title:           Horizon illumination and holographic bulk reconstruction in AdS/CFT
+Subject:         Avon Labs Research · 2026-12-26
+Author:          Ronak Patel
+Pages:           12
+a1439c7503add78eacf2126eabcdec1cd887740f433059a1f1823287dac6cefe  horizon-illumination-holographic-bulk-reconstruction-ads-cft.pdf
+Normal and optimized isolated stdout matched expected.txt by cmp.
+1548d006f2ee224cb8df6d9dc0b8c6ceef3fe38a8277c106d990157a97808f87  expected.txt
+1548d006f2ee224cb8df6d9dc0b8c6ceef3fe38a8277c106d990157a97808f87  .build/plain
+1548d006f2ee224cb8df6d9dc0b8c6ceef3fe38a8277c106d990157a97808f87  .build/optimized
+PASS 16 artifacts, byte-exact
+Four standalone figures also passed qpdf --check.
+Poppler 26.10.0 at 150 dpi. All 12 pages matched the visually inspected originals outside the header strip.
+Headers visually checked on pages 1 and 12. No clipping or overlap observed.
+Temporary PNGs removed. Final page render digests follow.
+d2b50ffea0ce6f44e8b88e8c15e93d88c68e004971272ae6fd8f516a9b2547e5  p-01.png
+78a2f54fce55a268bc592c22357699d922bb05c1e78fecc3fc312b08f3577566  p-02.png
+4a8b272d634fa61d4bdb13757c2df4db599d55e04073d0658222935fb1ae3df2  p-03.png
+736412d52466b654de51a16407409b86f721c8dd6c489bc58d8ef6e25de02c94  p-04.png
+f2ebd3ec75e5e9ad0fac021ab3a92916f75fbf2a6e57042faaef7c4ab6fec45d  p-05.png
+2c5c8d17097762d04691986d9ffaf08adb66883d0c737903ec445dfd300d71f8  p-06.png
+083f889626044cb85d48f6648d1f7d3e4902c73495efb9f187f53a01116e29d6  p-07.png
+e2e2915b9001cd99004db5d2a5dee38b38f6042191d0746baf43b7b9c5898ff6  p-08.png
+02d0b0511477df77d6ae53acdeed6cdee979816c7c281fbac30c35812eea989d  p-09.png
+ec1dd1a1f485f77b0de4c70d5573133cf3d319ef556f0c937fe29dfa2e7a2a58  p-10.png
+f068df80a822591824088e19863705f5f9fb62ff2cfc4a192677df785078b93d  p-11.png
+fdbd61f74e3031922092247c2ec6ff6669440fd903a2265280b8780afbb22094  p-12.png

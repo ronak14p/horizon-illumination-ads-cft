@@ -1,0 +1,45 @@
+half amplitude qz=1.678346990, max Parseval relative error=2.220e-16
+z=4 Q=4 kappa Helmholtz=5346396.7 AdS=522712.38
+channel tests=27 max privacy, recovery Frobenius residuals=1.923e-16, 2.220e-16
+Fresnel z/R=0.5 F=1.000000 peak=0.5 L2=0.009901 dz/R=0.000000
+Fresnel z/R=1 F=1.000000 peak=1 L2=0.009901 dz/R=0.000000
+Fresnel z/R=2 F=0.997875 peak=2 L2=0.009922 dz/R=0.000000
+Fresnel z/R=4 F=0.789110 peak=4 L2=0.012514 dz/R=0.000000
+Fresnel z/R=8 F=0.323108 peak=7.95 L2=0.053424 dz/R=0.050000
+AdS z/R=0.5 F=0.998400 peak=0.5 L2=0.009917 dz/R=0.000000
+AdS z/R=1 F=0.937500 peak=1 L2=0.010554 dz/R=0.000000
+AdS z/R=2 F=0.590400 peak=1.85 L2=0.438465 dz/R=0.150000
+AdS z/R=4 F=0.215335 peak=2.45 L2=1.194024 dz/R=1.550000
+AdS z/R=8 F=0.060133 peak=2.6 L2=1.065026 dz/R=5.400000
+continuous bias slope / d^7 at d=32: -0.120234409
+normalized separation d=512 d^2*dist=0.54126459
+M_eq Cmb=4.50156181e+22 kg
+M_eq Sun=2.12560754e+19 kg
+M/Msun=1 r=2953.25 m B=1.51323e+77 T=6.17026e-08 K t*=0.00349408 s gamma=3.654436e+38
+  au: N=1.169506e+30/s Pin/LH=2.794662e+39
+  near: N=2.602364e+43/s Pin/LH=5.899512e+52
+M/Msun=10 r=29532.5 m B=1.51323e+79 T=6.17026e-09 K t*=0.03584811 s gamma=3.654436e+39
+  au: N=1.169506e+32/s Pin/LH=2.794661e+43
+  near: N=2.602364e+43/s Pin/LH=5.899512e+54
+M/Msun=4.3e+06 r=1.269898e+10 m B=2.797963e+90 T=1.434944e-14 K t*=17612.54 s gamma=1.571407e+45
+  au: N=1.91455e+43/s Pin/LH=8.092219e+65
+  near: N=2.602364e+43/s Pin/LH=1.09082e+66
+M/Msun=6.5e+09 r=1.919613e+13 m B=6.393399e+96 T=9.492708e-18 K t*=2.849869e+07 s gamma=2.375383e+48
+  near: N=2.602364e+43/s Pin/LH=2.492544e+72
+5a83765b675202046b648583e07e62f2f1f97dce224bc0fe42db2cd0dfd808c8  extracted_datasets/DATASET_INDEX.json
+4a36995ce83151cabdf3cf4b9042f394a9e1ddadd3a92ace373fa12d0585ac20  extracted_datasets/aperture.csv
+45d44542f7905fb3d3ec5f039486bea228e8ced31f91860b18dbf1ee4326102b  extracted_datasets/conditioning.csv
+e6298c641a607f64a8505aa4be943b85f35994784ff09b3a6eeafebf6dd47989  extracted_datasets/constants.csv
+c13abe1cd142783e2f5a9dca5094df0cb0c0d8521d615327041552d7a96d0860  extracted_datasets/horizons.csv
+f53fc0ad98610448447011389a7ef48f7ba2abae7b5752a31a5327e8a10851db  extracted_datasets/illumination.csv
+8827730e4a936ca8ab79329037fec50d12f6a395336ab5f92f0fc744fb83d6c3  extracted_datasets/mass_sweep.csv
+de8edb71b58d18387cc01b3581ed48f811ff89173e826a02d39a03d933b0e2d6  extracted_datasets/qutrit.csv
+88f86b5f3f17ff3dc0c7ec0ca377bcd10cec5e87208ecff30fa172af3e6b718c  extracted_datasets/ridge_bias.csv
+daae30caacf64e47f31dd627727f4f3c0d11c959578f693376012200f1674942  extracted_datasets/separation.csv
+82f180287c106757fc11fab234befe1b8861fc3332db3bf10420a1505cf11b3d  extracted_datasets/transfer.csv
+72e1c0caa40c14267f3ccd1340c162dcbaedfcebac1629e54c46a384bd533f63  figures/fig1_holographic_architecture.pdf
+16754824b660727cc592f485cda90a758e1d87f65c8132f76b962320291bb794  figures/fig2_kernel_uv_ir_comparison.pdf
+cf3587b7ef7f77b69222732c19e2eef87c8af83a33789b78a7188bf10519fcb0  figures/fig3_partial_illumination_wedge.pdf
+557403a21f3990d70b82b540b25dadbe64362b634dc4adc87df9ca0b14838890  figures/fig4_bh_horizon_scales.pdf
+1154c0a87e89c12086f0f8e56f00cb4d8bc62979826162d8c94707f96880cc64  generated.tex
+PASS 16 artifacts, byte-exact

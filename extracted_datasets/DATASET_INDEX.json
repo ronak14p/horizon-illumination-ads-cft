@@ -1,0 +1,168 @@
+{
+  "data": {
+    "aperture.csv": {
+      "columns": [
+        "model",
+        "z0_R",
+        "eta",
+        "captured_L2_squared",
+        "zhat_R",
+        "amplitude_re",
+        "amplitude_im",
+        "relative_L2",
+        "peak_error_R"
+      ],
+      "description": "Disk experiment, unit radius. Peak is on axis, error in units of R.",
+      "rows": 14664,
+      "sha256": "4a36995ce83151cabdf3cf4b9042f394a9e1ddadd3a92ace373fa12d0585ac20"
+    },
+    "conditioning.csv": {
+      "columns": [
+        "z",
+        "helm_min",
+        "ads_min",
+        "helm_kappa",
+        "ads_kappa",
+        "fresnel_kappa"
+      ],
+      "description": "Band 0 to 4 inclusive, k0=1, includes DC.",
+      "rows": 160,
+      "sha256": "45d44542f7905fb3d3ec5f039486bea228e8ced31f91860b18dbf1ee4326102b"
+    },
+    "constants.csv": {
+      "columns": [
+        "symbol",
+        "value",
+        "unit"
+      ],
+      "description": "Adopted constants, reference scales and thermal crossings.",
+      "rows": 17,
+      "sha256": "e6298c641a607f64a8505aa4be943b85f35994784ff09b3a6eeafebf6dd47989"
+    },
+    "horizons.csv": {
+      "columns": [
+        "name",
+        "mass_solar",
+        "mass_kg",
+        "radius_m",
+        "area_m2",
+        "nats",
+        "bits",
+        "temp_K",
+        "scramble_s",
+        "luminosity_W",
+        "gamma",
+        "radius_lp",
+        "area_lp2",
+        "temp_Tp",
+        "scramble_tp",
+        "mass_mp",
+        "luminosity_Pp"
+      ],
+      "description": "Schwarzschild models and pure de Sitter benchmark at H0. Blank means inapplicable.",
+      "rows": 5,
+      "sha256": "c13abe1cd142783e2f5a9dca5094df0cb0c0d8521d615327041552d7a96d0860"
+    },
+    "illumination.csv": {
+      "columns": [
+        "mass_solar",
+        "case",
+        "distance_m",
+        "status",
+        "proxy_W_m2",
+        "fraction",
+        "Pin_W",
+        "photons_s",
+        "LH_W",
+        "ratio",
+        "load_per_scramble"
+      ],
+      "description": "Static emitter. Euclidean flux proxy. Count per asymptotic second. Blank when excluded.",
+      "rows": 8,
+      "sha256": "f53fc0ad98610448447011389a7ef48f7ba2abae7b5752a31a5327e8a10851db"
+    },
+    "mass_sweep.csv": {
+      "columns": [
+        "mass_solar",
+        "bits",
+        "scramble_s",
+        "near_ratio",
+        "au_ratio"
+      ],
+      "description": "Curves for Figure 4. AU branch stops outside photon sphere.",
+      "rows": 303,
+      "sha256": "8827730e4a936ca8ab79329037fec50d12f6a395336ab5f92f0fc744fb83d6c3"
+    },
+    "qutrit.csv": {
+      "columns": [
+        "lost",
+        "first",
+        "second",
+        "j",
+        "k",
+        "privacy_F_error",
+        "recovery_F_error",
+        "single00",
+        "single01",
+        "single02",
+        "single10",
+        "single11",
+        "single12",
+        "single20",
+        "single21",
+        "single22",
+        "decoded00",
+        "decoded01",
+        "decoded02",
+        "decoded10",
+        "decoded11",
+        "decoded12",
+        "decoded20",
+        "decoded21",
+        "decoded22"
+      ],
+      "description": "Channels on matrix units E_jk, real entries in row-major order. Indices start at zero.",
+      "rows": 27,
+      "sha256": "de8edb71b58d18387cc01b3581ed48f811ff89173e826a02d39a03d933b0e2d6"
+    },
+    "ridge_bias.csv": {
+      "columns": [
+        "d",
+        "speed_squared",
+        "slope",
+        "slope_over_d7",
+        "eta",
+        "finite_difference"
+      ],
+      "description": "Continuous AdS stationary point. Last column is a one-sided numerical derivative.",
+      "rows": 6,
+      "sha256": "88f86b5f3f17ff3dc0c7ec0ca377bcd10cec5e87208ecff30fa172af3e6b718c"
+    },
+    "separation.csv": {
+      "columns": [
+        "d",
+        "L2_distance",
+        "d_squared_times_distance"
+      ],
+      "description": "Unit disk normalized AdS signatures at d and 2d.",
+      "rows": 10,
+      "sha256": "daae30caacf64e47f31dd627727f4f3c0d11c959578f693376012200f1674942"
+    },
+    "transfer.csv": {
+      "columns": [
+        "z",
+        "q",
+        "helmholtz",
+        "ads_static",
+        "fresnel"
+      ],
+      "description": "Dimensionless, k0=1. Moduli for radial wave number q.",
+      "rows": 2004,
+      "sha256": "82f180287c106757fc11fab234befe1b8861fc3332db3bf10420a1505cf11b3d"
+    }
+  },
+  "format": "UTF-8 CSV with header, 15 significant digits, LF, missing = empty",
+  "generator": "scripts/verify.py",
+  "project": "horizon-illumination-holographic-bulk-reconstruction-ads-cft",
+  "seed": 1175
+}

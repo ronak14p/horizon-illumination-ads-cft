@@ -1,0 +1,617 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=.91in,right=.91in,top=.91in,bottom=.88in,headheight=15pt,headsep=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,fancyhdr}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{153452}
+\definecolor{sea}{HTML}{006C68}
+\hypersetup{linkcolor=sea,citecolor=sea,urlcolor=sea,pdfauthor={Ronak Patel},
+pdftitle={Horizon illumination and holographic bulk reconstruction in AdS/CFT},
+pdfsubject={Avon Labs Research · 2026-12-26}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Avon Labs Research · 2026-12-26}
+\fancyhead[R]{\small\sffamily\color{sea}Holographic Bulk Reconstruction}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}PATEL\quad / \quad HORIZON ILLUMINATION}
+\fancyfoot[R]{\small\sffamily\color{sea}\thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\emergencystretch}{1.4em}
+\raggedbottom
+\newcommand{\sect}[2]{{\color{ink}\sffamily\LARGE\bfseries #1\quad #2\par}\vspace{3pt}}
+\newcommand{\lead}[1]{\textcolor{sea}{\textbf{#1.}}\enspace}
+\newcommand{\captext}[2]{\par{\small\color{ink}\textsf{\textbf{#1.}}\enspace #2\par}}
+\newcommand{\img}[2]{\par\centerline{\includegraphics[width=#1\linewidth]{figures/#2.pdf}}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\e}{\mathrm e}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{#1}}}
+\input{generated.tex}
+\begin{document}
+{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont
+Horizon illumination and holographic\\bulk reconstruction in AdS/CFT\par}
+\vspace{3pt}
+{\large\textbf{Ronak Patel}}\quad Avon Labs\quad
+\href{https://orcid.org/0009-0000-8632-162X}{ORCID 0009-0000-8632-162X}\par
+\vspace{3pt}
+\lead{Abstract}Could sunlight replay data on a black hole as a three-dimensional world?
+We separate three operations hidden in that question. A coherent beam can replay a
+wavefront. Euclidean anti-de Sitter (AdS) evolution smooths boundary sources.
+A quantum code can assign several boundary representatives to one bulk observable.
+For a static massless scalar we compare the first two operations on the same plane.
+We derive a disk restriction law and a depth discrimination bound. Even beyond the
+vacuum disk's geometric reach, a noiseless parametric source remains identifiable.
+Its normalized signatures at depths $z$ and $2z$ approach one another as $(R/z)^2$.
+A three-qutrit calculation tests the different, exact meaning of quantum erasure
+recovery. Finally, a relativistic capture model quantifies how much solar radiation
+enters a Schwarzschild hole. Neither absorbed power nor horizon area supplies a
+mechanism for projecting a spacetime.
+
+\img{.93}{fig1_holographic_architecture}
+\captext{Figure 1}{Two constructions with a two-dimensional input. Left, a reference
+wave illuminates a designed mask. Right, the highlighted disk belongs to the spatial
+boundary of vacuum AdS. Its Ryu--Takayanagi (RT) surface encloses the shaded
+slice. There is no black hole in this right-hand geometry.}
+
+\lead{What is encoded}The holographic principle of 't Hooft and Susskind \cite{th,ss} motivated
+a gravitational accounting of degrees of freedom. The Maldacena correspondence and
+its source dictionary \cite{mal,gkp,wit} relate a gravitational theory to a conformal field
+theory (CFT). The CFT lives at the asymptotic boundary. A stretched horizon instead
+describes the exterior response of a particular black hole. Treating these as one
+screen would assume the central claim we need to test.
+
+\lead{Plan of the comparison}Sections 1--3 derive the propagation and geometric
+facts used below. Our model-specific results are the disk discrimination bound,
+the measured bias of a matched reconstruction and its small-penalty derivative.
+The threshold code and black-hole laws are prior results. We use them as controls
+on what a physical interpretation would need to explain.
+
+\newpage
+\sect{1}{A common plane for two propagation laws}
+Let $\widehat f(k)=\int\e^{-\ii k\cdot x}f(x)\,\dd^2x$ with inverse measure
+$\dd^2k/(2\pi)^2$ and $q=|k|$. Start with Schwartz data and extend bounded
+multipliers to $L^2$. A complex mask $m$ under illumination $a$ supplies $f=am$.
+A phase-sensitive measurement or selection of a diffraction order is implicit.
+For instance, the cross term $O\bar a$ in $|O+a|^2$ gives $|a|^2 O$ on replay
+by $a$. The other cross term generates a conjugate image \cite{good}.
+
+\lead{Proposition 1 (Scale-depth correspondence and kernel structural equivalence)}
+For $z>0$, both the outgoing scalar Helmholtz solution and the regular,
+source-normalized Euclidean AdS scalar on the static sector are translation-invariant
+contractions. They share the Fourier basis. For $k_0=2\pi/\lambda_0$ and
+$\nu=\sqrt{9/4+m_b^2L^2}>0$ their respective multipliers are
+\begin{equation}
+ H_z(q)=\exp\!\big(\ii z\sqrt{k_0^2-q^2}\big),\qquad
+ A_z(q)=\frac{2^{1-\nu}}{\Gamma(\nu)}(qz)^\nu K_\nu(qz).
+\end{equation}
+Use the nonnegative real or positive imaginary square root. At $q=0$ set
+$A_z=1$. Every AdS amplitude level $0<a<1$ occurs at a unique $q=s_a/z$.
+Optical modulus is unity through $q=k_0$ and decays beyond it. In particular,
+these operators cannot be unitarily equivalent on the plane.
+
+\begin{proof}
+The Helmholtz equation gives $\widehat u''+(k_0^2-q^2)\widehat u=0$.
+Radiation or decay selects the stated branch, with a bounded constant at grazing
+incidence. In Euclidean AdS$_4$, with metric
+$L^2(\dd z^2+\dd x^2+\dd\tau^2)/z^2$, the Klein--Gordon equation for a mode
+of Euclidean frequency $\omega_E$ reduces to
+\[
+ z^2\phi''-2z\phi'-(p^2z^2+m_b^2L^2)\phi=0,\qquad p^2=q^2+\omega_E^2 .
+\]
+The decaying solution for $p>0$ is proportional to $z^{3/2}K_\nu(pz)$.
+Remove the leading $z^{3/2-\nu}$ source power and use
+$s^\nu K_\nu(s)\to2^{\nu-1}\Gamma(\nu)$ at zero. Time-independent sources
+set $p=q$ (equivalently integrate the time kernel). The derivative of
+$s^\nu K_\nu(s)$ is $-s^\nu K_{\nu-1}(s)<0$, and its limit at infinity
+is zero. Plancherel proves contraction. Only the optical map preserves the norm
+of a nonzero function supported spectrally inside an open band.
+\end{proof}
+
+\lead{A normalized example}For $m_b=0$, $\Delta=3/2+\nu=3$. The Euclidean
+kernel $(4/\pi^2)z^3/(z^2+|x|^2+\tau^2)^3$ integrates in $\tau$ to
+\begin{equation}
+ P_z(x)=\frac{3z^3}{2\pi(z^2+|x|^2)^{5/2}},\qquad
+ \int_{\R^2} P_z=1,\qquad A_z=(1+qz)\e^{-qz}.
+\end{equation}
+Polar integration gives the mass and the elementary $K_{3/2}$ gives the transform.
+The half-amplitude level is $qz\simeq\Half$. This is a precise UV/IR scale
+\cite{sw}, without a hard spectral projection.
+
+\lead{A second distinction}Homogeneous optical propagation composes in depth,
+$H_{z+w}=H_zH_w$. For (2) the exact defect is
+$A_z A_w-A_{z+w}=q^2zw\,\e^{-q(z+w)}$. One cannot advance the normalized
+Euclidean response by repeatedly applying the same mask-to-plane filter at each
+step. This follows also from the explicit radial dependence of its wave equation.
+
+\newpage
+\sect{2}{Which modes survive?}
+\lead{Diffraction}Expanding the square root for $q/k_0\ll1$ gives
+$H_z^{\rm F}=\e^{\ii k_0 z-\ii zq^2/(2k_0)}$, with phase error
+$O(zq^4/k_0^3)$ uniformly on subbands bounded away from grazing.
+Its inverse transform gives the Fresnel approximation to scalar diffraction,
+\[
+ u_z(x)=\frac{\e^{\ii k_0z}}{\ii\lambda_0z}
+     \int_{\R^2} f(y)\exp\!\left(\frac{\ii k_0|x-y|^2}{2z}\right)\dd^2y .
+\]
+This quadratic approximation has unit modulus at every frequency. The sharp
+propagating boundary belongs to exact Helmholtz theory. Evanescent information
+can survive in the near field. A finite numerical aperture restricts the propagating
+band further. Ordinary sunlight spans directions and frequencies, so the coherent
+model requires a prepared mode with appropriate mutual coherence.
+
+\img{1}{fig2_kernel_uv_ir_comparison}
+\captext{Figure 2}{Lengths in $k_0^{-1}$. A, the dotted line marks grazing incidence.
+B, spectral condition numbers for $0\le q\le4k_0$. The AdS comparison adopts
+the same length unit. It has no intrinsic optical wavelength.}
+
+\lead{Exact inverse cost}On a periodic grid the unitary Fourier transform diagonalizes
+each convolution. Singular values are the moduli. For a band containing zero and
+ending at $Q$ the ratio of largest to smallest for the two exact models is
+\begin{equation}
+ \kappa_H=\exp\!\big(z\sqrt{(Q^2-k_0^2)_+}\big),\qquad
+ \kappa_A=\frac{\e^{Qz}}{1+Qz}\quad(\Delta=3).
+\end{equation}
+These are also norm products on a continuous band by essential extrema.
+Without a band limit the inverses are unbounded. Unit optical $L^2$ power holds
+for propagating data or Fresnel evolution. In general the squared norm is
+$\int|\widehat f|^2|H_z|^2\,\dd^2k/(2\pi)^2$. This plane norm is distinct from
+longitudinal energy flux, which weights propagating modes by their normal velocity.
+
+\lead{Computational checks}At $Q/k_0=k_0z=4$, the ratios are $\OptCond$ and
+$\AdsCond$. We compared dense singular values on a $6\times6$ torus, verified
+the Hankel transform of (2) by quadrature and tested plane norms on complex
+$64\times64$ data (seed 1175). The largest relative Parseval residual was
+$\Parseval$. These checks concern linear propagation, independent of any
+assumption about a CFT state.
+
+\newpage
+\sect{3}{A disk in the vacuum boundary}
+\lead{Sources and operators}The Euclidean dictionary differentiates a generating
+functional with respect to a source. In contrast, in a free-field semiclassical sector
+Lorentzian reconstruction takes the schematic HKLL form \cite{hkll}
+\[
+ \Phi(z,t,x)=\int K_\Delta(z,t,x\mid t',y)\,
+                 {\cal O}(t',y)\,\dd t'\,\dd^2y .
+\]
+The boundary coefficient of a normalizable mode is now operator data. For timelike
+momenta $p_L=\sqrt{\omega^2-q^2}$, the normalizable radial factor with unit
+$z^\Delta$ coefficient is
+$2^\nu\Gamma(1+\nu)p_L^{-\nu}z^{3/2}J_\nu(p_Lz)$.
+It follows from the same radial equation with opposite momentum sign and the
+small-argument Bessel expansion. Smearing can require distributions or analytic
+continuation. Interactions, gauge dressing, state choice and black-hole backgrounds
+complicate this construction \cite{lr}. Equation (2) is a static source response.
+It does not implement this operator identity.
+
+\lead{Geometric lemma}For a boundary disk $D_R$ at $t=0$ in Poincaré vacuum
+AdS$_4$, the closures of the classical causal and entanglement wedge slices have
+$r^2+z^2\le R^2$ with $r=|x|$. In particular their central reach is $z_{\max}=R$.
+
+\begin{proof}
+Set the boundary light speed to one. The boundary domain of dependence has
+tips $(\pm R,0)$. Bulk null cones are those of the flat conformal metric.
+At zero time, the intersection of the future of the lower tip and the past of
+the upper tip gives the claimed ball. For the RT construction
+\cite{rt,chm}, the area of a radial graph is
+$2\pi L^2\int r z^{-2}\sqrt{1+z'^2}\,\dd r$. The graph
+$z=\sqrt{R^2-r^2}$ solves the Euler equation. For minimality, the hemispheres
+of varying radius foliate hyperbolic space. Their unit normal is
+$n=(z/L)(x,z)/\sqrt{r^2+z^2}$. Direct differentiation gives
+$\partial_i[(L/z)^3 n^i]=0$. The flux equals area on a leaf and is at most area
+on a competitor. Apply the divergence theorem to homologous surfaces with the
+same regulated rim and then remove the regulator. The cap therefore bounds
+the RT slice.
+\end{proof}
+
+\lead{Scope of the boundary}In this geometry the time development of the cap is
+the wedge. The closed rim specifies a supremum, without assigning a decoder to
+the extremal surface itself. The identification of reconstructible algebras uses
+additional code-subspace and entanglement assumptions \cite{adh,dhw}.
+For an exterior logical operator $X$ with a noncommuting partner $Y$ represented
+on the complement, no disk representative of $X$ can preserve the code and
+implement it exactly. Disjoint representatives commute, so their restrictions
+would force $[X,Y]=0$. This conditional obstruction says nothing about fitting
+a classical source whose family is known in advance.
+
+\lead{What the area measures}For a cutoff $z=\epsilon$, substitution of the
+hemisphere in the area integral gives
+\[
+ \mathcal A_\epsilon=2\pi L^2 R\int_\epsilon^R\frac{\dd z}{z^2}
+             =2\pi L^2(R/\epsilon-1).
+\]
+At leading classical order RT assigns the disk entropy $\mathcal A_\epsilon/(4G_4)$
+in units $\hbar=c=1$, with $G_4$ the bulk Newton constant. The divergence
+scales with the entangling circle's perimeter. The geometric input is the
+entanglement of a state across a cut. A mask's captured intensity, which we
+calculate next, is a different functional even on the identical disk.
+
+\newpage
+\sect{4}{What a shadow removes}
+Write $M_R$ for multiplication by the disk indicator. We distinguish arbitrary
+mask data from a family of known signatures. In the second problem the unknowns
+are depth and a complex amplitude, with the transverse center fixed on axis.
+
+\lead{Proposition 2 (Obstruction to classical local readout and quantum erasure recovery)}
+If an allowed mask class contains $\pm h$ with $M_R h=0$ and $Th\ne0$,
+every decoder from $M_R f$ to a linear target $Tf$ has worst-case error at
+least $\norm{Th}$ on this pair. This applies to unrestricted $L^2$ masks and
+each finite-depth multiplier above. By contrast, there exists an isometric
+encoding of one qutrit in three shares whose single-share channel is constant
+on states and whose channel to any pair has an exact left inverse.
+
+\begin{proof}
+Both masks give the same observation. For a common output $b$, the triangle
+inequality gives $2\norm{Th}\le\norm{Th-b}+\norm{-Th-b}$. A nonzero
+smooth function supported outside the disk suffices because the multipliers
+never vanish at finite $q$. The constructive quantum part is proved in
+Section 6. The hypotheses change there because the data have a redundant
+encoding.
+\end{proof}
+
+\lead{Theorem (Disk energy and depth discrimination)}
+Normalize the static kernel in plane $L^2$, obtaining
+$b_z(r)=2(1+r^2/z^2)^{-5/2}/(\sqrt\pi z)$.
+Let $v_z=M_Rb_z/\norm{M_Rb_z}$ and $d=z/R$. Then
+\begin{align}
+ F_A(d)&=\norm{M_Rb_z}^2=1-(1+d^{-2})^{-4},\\
+ \norm{v_z-v_{2z}}&=\frac{15}{8\sqrt{12}}d^{-2}+O(d^{-4}) .
+\end{align}
+Every finite positive depth is identifiable on any open central disk up to a
+nonzero overall amplitude. Yet with adversarial additive noise of norm at least
+half the separation allowed, no estimator guarantees depth error below $z/2$
+on these two normalized hypotheses.
+
+\begin{proof}
+For (4) integrate $2\pi r|b_z|^2$. The logarithmic derivative with respect to
+$r^2$ at the center equals $-5/(2z^2)$, independent of amplitude.
+In disk probability measure $u=r^2/R^2$ is uniform on $[0,1]$. Multiplying
+$v_z$ by $\sqrt{\pi R^2}$ changes to this measure isometrically. Uniform
+Taylor expansion and normalization give
+$1-\frac52 d^{-2}(u-\frac12)+O(d^{-4})$.
+Subtract the expansion at $2d$ and use $\operatorname{Var}(u)=1/12$.
+The midpoint of the two signatures is admissible under both hypotheses.
+At least one of the two depth errors there is $\ge z/2$.
+\end{proof}
+
+At $d=\Deep$, quadrature gives $d^2\norm{v_z-v_{2z}}=\Dist$ to six decimals.
+The ratio of relative depth separation to signature distance grows
+quadratically. Exponential growth in (3) refers to a different task, inversion
+of an entire frequency band. Neither result singles out $d=1$ as a singularity.
+
+\lead{A band-limited exception}A compactly supported Fourier spectrum makes
+the mask real analytic by differentiating its Fourier integral. Values on a
+nonempty open disk then fix the mask everywhere by continuation, so the
+null-space hypothesis of Proposition 2 fails. Stability still fails on the
+infinite plane. Translate a fixed nonzero band-limited mask arbitrarily far
+away. Its restricted norm tends to zero by integrability of $|f|^2$, while
+translation invariance keeps $\norm{Tf}$ fixed. Thus no bounded linear
+decoder on disk data can reproduce the full propagated plane for this class.
+
+\newpage
+\sect{5}{A reproducible depth experiment}
+\lead{Encoding a spot}Take $R=1$ as length unit. A localized unit template
+$g_z$ is a Gaussian in $(x_1,x_2,\log Z)$ centered at $(0,0,\log z)$. Its amplitude is proportional to $\exp[-|x|^2/(2w^2)-\log^2(Z/z)/(2s^2)]$,
+$w=0.05$, $s=0.12$, normalized in $\dd^2x\,\dd Z/Z$.
+We assign its center the boundary signature $b_z$ of Section 4 or
+\[
+ b_z^{\rm F}(r)=\frac{\exp[-r^2/(2w^2 v)]}{\sqrt\pi w v},\qquad
+ v=1-\frac{\ii z}{k_0w^2},\qquad
+ F_{\rm F}=1-\exp\!\left[-\frac{1}{w^2|v|^2}\right].
+\]
+The latter is a Gaussian waist back-propagated under Fresnel evolution with
+$k_0=100$, omitting a carrier phase absorbed in the amplitude. Gaussian Fourier
+transformation gives the displayed formula and radial integration gives the
+captured squared norm. The AdS signature is a normalized adjoint point probe of
+(2). Both are deliberately specified encoders for a single source. A full three-dimensional
+field cannot generally be determined from one monochromatic plane.
+
+\lead{Readout}For unit input amplitude let $y=M_1 b_{z_0}$, in each model's
+own notation. Minimize $\norm{y-aM_1b_t}^2+\eta|a|^2$ over the complex
+amplitude and candidate depths $t$. Completing the square gives
+\begin{equation}
+ \hat z=\arg\max_t\frac{|\langle M_1 b_t,y\rangle|^2}{F(t)+\eta},
+ \qquad \hat a=\frac{\langle M_1 b_{\hat z},y\rangle}{F(\hat z)+\eta}.
+\end{equation}
+Use the same grid $0.25,0.30,\ldots,8$ for truth and search. Evaluate the
+two-dimensional overlaps by radial Gauss--Legendre integration with 256 nodes,
+checked at 384. Relative field error $E=\norm{\hat a g_{\hat z}-g_{z_0}}$
+obeys $E^2=1+|\hat a|^2-2\operatorname{Re}(\hat a)
+\exp[-\log^2(\hat z/z_0)/(4s^2)]$. The peak error is axial since the transverse
+center is given. The volume norm is a chosen loss on templates, without a claim
+of gravitational invariance.
+
+\captext{Table 1}{Noiseless disk fits with $\eta=10^{-2}$. All lengths are in disk
+radii. $F$ is captured energy in the plane norm, rounded to four decimals.}
+{\small\centering\renewcommand{\arraystretch}{1.06}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule Encoder & $z_0/R$ & $F$ & $\hat z/R$ & $E$ & $|\hat z-z_0|/R$\\
+\midrule\DiskRows\bottomrule
+\end{tabular*}\par}
+At zero penalty, Cauchy--Schwarz gives the unique correct depth because distinct
+signatures are nonproportional on the disk. The code checks every grid point.
+Positive penalty favors templates with larger captured norm and can move the
+peak toward the boundary. The errors measure this bias under a matched model.
+They are neither noisy sensor data nor universal resolution limits.
+
+\newpage
+\sect{6}{Erasing a share instead of blocking a beam}
+\img{1}{fig3_partial_illumination_wedge}
+\captext{Figure 3}{A and B share a field-error scale. White dashes mark $z_0=R$,
+dots the penalty in Table 1. C shows axial bias. D places the geometric access
+criterion beside exact code access. The code has no depth variable, so its two
+rows are constant. The disk shading represents geometry alone.}
+
+\lead{Constructive proof of Proposition 2, quantum part}
+Use the threshold code of Cleve, Gottesman and Lo \cite{cgl}, with arithmetic
+in $\mathbb F_3$. Its disjoint normalized codewords define an isometry
+\[
+ V|j\rangle=3^{-1/2}\sum_{r=0}^2|r,r+j,r+2j\rangle .
+\]
+Any two coordinates determine $r,j$. Tracing them out kills all off-diagonal
+logical matrix units and gives $I/3$ for each diagonal unit. Cyclically order
+the two retained shares as $u,v$, so the missing one is $2v-u$. The permutation
+$|u,v\rangle\mapsto|v-u,2v-u\rangle$ is invertible. On an encoded input
+$|\psi\rangle$ it gives
+$|\psi\rangle\otimes3^{-1/2}\sum_s|s,s\rangle$ including the erased register.
+Thus the decoder still works after tracing that register. Linearity preserves
+coherence even with an external reference. \hfill$\square$
+
+\lead{Channel check}For all three erasures and all nine logical matrix units the
+largest Frobenius residuals were $\Qpriv$ for privacy and $\Qrec$ for recovery.
+Two authorized pairs intersect, so there are no disjoint copies. The example
+illustrates the operator redundancy in holographic codes \cite{adh,happy}.
+Classical secret sharing also has thresholds. The specifically quantum test is
+identity on off-diagonal operators and hence preservation of entanglement.
+There is no general ranking of quantum and classical imaging performance.
+
+\newpage
+\sect{7}{The physical screen and its clocks}
+Consider uncharged, nonrotating, asymptotically flat model holes. Sgr A* and
+M87* denote fiducial masses $4.3\times10^6$ and $6.5\times10^9$ in solar
+units. We ignore spin and the accretion environment. With
+$\ell_P^2=\hbar G/c^3$, $t_P=\ell_P/c$, $m_P=\hbar/(c\ell_P)$ and
+$T_P=m_Pc^2/k_B$, the area and temperature laws \cite{bek,hawk} give
+\begin{align}
+ r_s&=2GM/c^2,\quad A=4\pi r_s^2,\quad S=S_{\rm BH}/k_B
+     =A/(4\ell_P^2),\quad B=S/\ln 2,\\
+ T_H&=\frac{\hbar c}{4\pi k_B r_s},\qquad
+ t_*:=\frac{\hbar}{2\pi k_B T_H}\ln S=\frac{2r_s}{c}\ln S .
+\end{align}
+Here $S$ is in nats. $B$ counts entropy in bits and need not count individually
+addressable memory cells. The fast scrambling estimate in (8) adopts one
+thermal time convention \cite{hp,fast,shock}. Prefactors and additive times
+depend on the perturbation and protocol. It is neither a Page time nor a
+measurement of an actual source.
+
+\captext{Table 2}{SI scales. The last row substitutes the de Sitter temperature and
+area at $R_H=c/H_0$. A dash denotes an inapplicable quantity.}
+{\centering\footnotesize\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule Model & $r$ (m) & $A$ (m$^2$) & $S$ (nats) & $B$ (bits) & $T$ (K) & $t_*$ (s)\\
+\midrule\HorizonRows\bottomrule
+\end{tabular*}\par}
+
+\captext{Table 3}{Planck units and the static blueshift at one Planck proper length.
+For $\mu=M/m_P$, the independent checks use $r_s/\ell_P=2\mu$,
+$S=4\pi\mu^2$, $T_H/T_P=(8\pi\mu)^{-1}$ and $t_*/t_P=4\mu\ln S$.}
+{\centering\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule Model & $r/\ell_P$ & $A/\ell_P^2$ & $T/T_P$ & $t_*/t_P$ & $\gamma$\\
+\midrule\PlanckRows\bottomrule
+\end{tabular*}\par}
+
+\lead{Static membrane}Set $f(r)=1-r_s/r$. A static detector measures photon
+energy $E_\infty/\sqrt{f(r)}$. With $x=\sqrt{r/r_s-1}$ the proper radial
+distance from the horizon on a static slice is
+\[
+ \ell=r_s[x\sqrt{1+x^2}+\operatorname{arsinh}x],\qquad
+ \gamma=\frac{\sqrt{1+x^2}}{x}\sim\frac{2r_s}{\ell}.
+\]
+We solve for $x$ in scaled units to avoid subtracting nearly equal radii.
+The membrane paradigm \cite{mem} replaces the excised region by effective
+boundary conditions for exterior observers. At $\ell=\ell_P$ the result is a
+formal extrapolation. It is observer dependent and does not predict the
+response of a freely falling camera or the reflectivity of a material surface.
+
+\newpage
+\sect{8}{How many photons enter?}
+\lead{Emitter and capture}Place a supported isotropic point emitter of local
+luminosity $L_\odot$ and solar blackbody color temperature $T_\odot$ at
+areal radius $d>3r_s/2$. This is an ideal lamp. A literal Sun cannot fit
+at the near distance for stellar masses. For null rays the radial potential
+is proportional to $f(r)/r^2$, maximized at $3r_s/2$. Thus the critical impact
+parameter satisfies $b_c^2=27r_s^2/4$ \cite{rays}. In the static emitter frame
+$b=d\sin\theta/\sqrt{f(d)}$ for angle $\theta$ from inward radial. Only the
+inward cone with $b<b_c$ is captured. Its isotropic fraction is
+\begin{equation}
+ X=\frac{b_c^2 f(d)}{d^2},\qquad
+ p=\frac{1-\sqrt{1-X}}2=\frac{X}{2(1+\sqrt{1-X})}.
+\end{equation}
+The rationalized form avoids cancellation. The Planck number and energy integrals
+give $\bar E=\pi^4 k_BT_\odot/[30\zeta(3)]=\MeanE$ J locally. Each photon
+loses a factor $\sqrt{f(d)}$ in Killing energy relative to local energy and the
+emission clock supplies a second such factor in power. In steady state, per unit
+asymptotically normalized time,
+\begin{equation}
+ \dot N_\gamma=p\sqrt{f(d)}\,L_\odot/\bar E,\qquad
+ P_{\rm in}=p f(d)L_\odot,\qquad
+ L_H^{(0)}=A\sigma T_H^4=\frac{\hbar c^2}{3840\pi r_s^2}.
+\end{equation}
+The reference luminosity uses the horizon area and photon blackbody law.
+Greybody transmission and particle content alter the actual Hawking flux.
+Captured photons gain the factor $\gamma\sqrt{f(d)}$ in energy relative to
+emission in the stretched static frame. The corresponding sphere-averaged static
+power per area is $\gamma^2P_{\rm in}/(4\pi r^2)$ for steady infall.
+
+\captext{Table 4}{Solar lamp. $F_0=L_\odot/(4\pi d^2)$ is a flat-space reference
+in W m$^{-2}$. The rate counts captured photons per asymptotic second.
+Both powers are in watts. The ratio uses the benchmark in (10).}
+{\centering\footnotesize\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.26}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule Model & $d$ & $F_0$ & $\dot N_\gamma$ & $P_{\rm in}$ & $L_H^{(0)}$ & Ratio\\
+\midrule\LightRows\bottomrule
+\end{tabular*}\par}
+At $10r_s$ the captured power is $\NearP$ W independent of mass. At large
+$d/r_s$, $P_{\rm in}\sim \pi b_c^2 F_0$. Even the largest incident energy per
+scrambling time in these cases is only $\MaxLoad$ of $Mc^2$. This checks one
+global test-field criterion. It does not control local stress, the support of the
+lamp, or long-term backreaction.
+
+\lead{Why shining a beam cannot replay the horizon}In ingoing coordinates
+with $v=ct+r_*$ and $\dd r_*/\dd r=f^{-1}$, outgoing radial null curves
+satisfy $\dd r/\dd v=f/2$. At the event horizon the outgoing generator remains
+there, and inside it even the outward radial direction leads to smaller $r$.
+Scattered light can return from the exterior. A reflecting mask just outside
+$r_s$ would require additional microphysics beyond the absorbing horizon
+condition used in (9).
+
+\newpage
+\sect{9}{Absorption, radiation and information}
+\img{1}{fig4_bh_horizon_scales}
+\captext{Figure 4}{Schwarzschild mass sweep. Dots mark the four fiducial masses.
+The near-source power ratio scales as $M^2$. At fixed large distance it scales
+as $M^4$ until the far-field approximation fails. The AU curve stops at the
+domain limit of the exterior capture-cone calculation.}
+
+\lead{Thermal crossing}For an isotropic bath at infinity,
+$M_{\rm eq}(T)=\hbar c^3/(8\pi G k_BT)$ exactly within the temperature law.
+At $2.7255$ K \cite{cmb} this gives $\MassCmb$ kg. At $5772$ K it gives
+$\MassSun$ kg. The latter assumes a whole thermal sky at the solar temperature.
+A diluted star has a different incident power. In a common photon channel with
+detailed balance, the Planck occupation increases strictly with temperature
+mode by mode. Consequently even today's microwave background makes these
+model holes net photon absorbers. A bolometric balance including other species
+requires their separate greybody spectra.
+
+\lead{An information bound}Consider a finite-dimensional regulated evaporation
+model with a pure state on remaining hole $B$ and radiation $E$. Schmidt rank
+gives $S(E)\le\min(\ln\dim E,\ln\dim B)$. For an added output $C$ of dimension
+$D$, subadditivity and Araki--Lieb give $|S(EC)-S(E)|\le\ln D$.
+For a message reference $J$, the chain rule and the same conditional entropy
+bounds imply
+\[
+ I(J:EC)-I(J:E)=I(J:C\mid E)\le 2\ln D .
+\]
+If $J$ starts decoupled from $E$ and a decoder on $EC$ perfectly restores a
+maximally entangled partner of dimension $K$, data processing forces $D\ge K$.
+This is a necessary bound. Energy or photon counts alone specify no such finite
+dimension. Incoming light entangled with a source also changes the pure-state split.
+
+\lead{What scrambling buys}Page's typical-state reasoning \cite{page} motivates a
+turnover of radiation entropy in a unitary evaporation model. Hayden--Preskill
+recovery \cite{hp} needs suitable scrambling, access to early radiation from an
+old hole and sufficient later outputs. Quantum extremal surface calculations
+\cite{pen,aem} reproduce a Page transition in controlled gravitational settings.
+None supplies an outgoing optical replay channel from an illuminated astrophysical
+horizon. Increased absorption can instead grow the area and change the state.
+
+\newpage
+\sect{10}{Bias, interpretation and scope}
+\lead{Corollary (Sensitivity of the fitted depth)}
+Why does the regularized estimate become shallow even though the signature
+is unique? Take the continuous AdS search with $R=1$ and true depth $d$.
+Let $t_\eta$ be the local maximum of (6) continuing $t_0=d$. For each fixed
+$d>0$ this branch exists near zero and satisfies
+\begin{equation}
+ \left.\frac{\partial t_\eta}{\partial\eta}\right|_{0}
+   =\frac{F_A'(d)}{2F_A(d)^2\norm{v'_d}^2}
+   \sim -\frac{3}{25}d^7 \qquad(d\to\infty).
+\end{equation}
+\begin{proof}
+Up to a positive constant the score is $F_A(t)/(F_A(t)+\eta)$ times
+$\langle v_t,v_d\rangle^2$. The latter factor has zero first derivative
+and second derivative $-2\norm{v'_d}^2$ at $d$ by differentiating the unit
+norm twice. This curvature is strictly negative since $\partial_d\log b_d(r)$
+varies with $r$. The mixed $t,\eta$ derivative of the score at $(d,0)$ is
+$F_A'(d)/F_A(d)^2$. Implicit differentiation gives (11).
+The expansion in Section 4 is analytic in $d^{-2}$ near zero, uniformly on
+the disk, so $\norm{v'_d}^2\sim25/(12d^6)$. Insert $F_A\sim4/d^2$ and
+$F_A'\sim-8/d^3$.
+\end{proof}
+At $d=\BiasDepth$ the calculated derivative divided by $d^7$ is $\BiasLimit$.
+We checked the stationary equation separately at penalties $10^{-5}d^{-6}$.
+The asymptotic is for the derivative at zero. It cannot predict the displacement
+at fixed nonzero penalty as $d$ tends to infinity. The broad bias in Figure 3
+is thus compatible with perfect noiseless discrimination on a finite grid.
+
+\lead{Cosmological limit}Our expanding universe is modeled on large scales by
+a Friedmann--Robertson--Walker geometry. A positive cosmological constant
+in the standard fit \cite{planck} would give a future approaching de Sitter
+space. Its conformal future is spacelike, unlike the timelike boundary of
+Lorentzian AdS. Tables 2 and 3 use $H_0=67.4$ km s$^{-1}$ Mpc$^{-1}$
+in a pure de Sitter comparison with $T=\hbar H_0/(2\pi k_B)$ \cite{gh}.
+A time-dependent Hubble radius need not be an event horizon. There is no
+derived CFT screen for our universe in this calculation.
+
+\lead{Reproduction}All numerical displays use the offline generator
+\texttt{scripts/verify.py}. Adopted inputs \cite{nist,iau,au} include
+$G=6.67430\times10^{-11}$ in SI, nominal $GM_\odot=1.3271244\times10^{20}$
+in SI, $L_\odot=3.828\times10^{26}$ W and the exact AU. The implied solar
+mass is $\SolarMass$ kg. Physical uncertainties remain even when model identities
+are exact. The archive includes the constants, channel matrices, model sweeps
+and a byte comparison against the reference outputs.
+
+\lead{Conclusion}Light reads a prepared mask. A gravitational dictionary
+specifies which boundary operations can recover an observable. The distinction
+can be tested by changing a penalty, tracing out a share or varying a photon
+flux. These experiments answer three different questions.
+
+\newpage
+\begingroup
+\renewcommand\refname{\sffamily\color{ink}References}
+\footnotesize
+\setlength{\parskip}{0pt}
+\begin{thebibliography}{99}
+\raggedright\setlength{\itemsep}{1.6pt}\setlength{\parsep}{0pt}
+\bibitem{th} G. 't Hooft, Dimensional reduction in quantum gravity (1993). \arx{gr-qc/9310026}.
+\bibitem{ss} L. Susskind, The world as a hologram, J. Math. Phys. 36 (1995). \arx{hep-th/9409089}.
+\bibitem{mal} J. Maldacena, The large $N$ limit of superconformal field theories and supergravity
+(1997 preprint, 1998 publication). \arx{hep-th/9711200}.
+\bibitem{gkp} S. Gubser, I. Klebanov and A. Polyakov, Gauge theory correlators from non-critical string
+theory (1998). \arx{hep-th/9802109}.
+\bibitem{wit} E. Witten, Anti de Sitter space and holography (1998). \arx{hep-th/9802150}.
+\bibitem{good} J. W. Goodman, \emph{Introduction to Fourier Optics}, 3rd ed., Roberts and Company (2005).
+\bibitem{sw} L. Susskind and E. Witten, The holographic bound in anti-de Sitter space (1998). \arx{hep-th/9805114}.
+\bibitem{hkll} A. Hamilton, D. Kabat, G. Lifschytz and D. Lowe, Holographic representation of local bulk
+operators (2006). \arx{hep-th/0606141}.
+\bibitem{lr} S. Leichenauer and V. Rosenhaus, AdS black holes, the bulk-boundary dictionary, and smearing
+functions (2013). \arx{1304.6821}.
+\bibitem{rt} S. Ryu and T. Takayanagi, Holographic derivation of entanglement entropy from AdS/CFT (2006).
+\arx{hep-th/0603001}.
+\bibitem{chm} H. Casini, M. Huerta and R. Myers, Towards a derivation of holographic entanglement entropy
+(2011). \arx{1102.0440}.
+\bibitem{adh} A. Almheiri, X. Dong and D. Harlow, Bulk locality and quantum error correction in AdS/CFT
+(2015). \arx{1411.7041}.
+\bibitem{dhw} X. Dong, D. Harlow and A. Wall, Reconstruction of bulk operators within the entanglement wedge
+in gauge-gravity duality (2016). \arx{1601.05416}.
+\bibitem{cgl} R. Cleve, D. Gottesman and H.-K. Lo, How to share a quantum secret (1999). \arx{quant-ph/9901025}.
+\bibitem{happy} F. Pastawski, B. Yoshida, D. Harlow and J. Preskill, Holographic quantum error-correcting codes:
+toy models for the bulk/boundary correspondence (2015). \arx{1503.06237}.
+\bibitem{bek} J. Bekenstein, Black holes and entropy, \href{https://doi.org/10.1103/PhysRevD.7.2333}{Phys. Rev. D 7, 2333 (1973)}.
+\bibitem{hawk} S. Hawking, Particle creation by black holes, \href{https://doi.org/10.1007/BF02345020}{Commun. Math. Phys. 43, 199 (1975)}.
+\bibitem{hp} P. Hayden and J. Preskill, Black holes as mirrors: quantum information in random subsystems
+(2007). \arx{0708.4025}.
+\bibitem{fast} Y. Sekino and L. Susskind, Fast scramblers (2008). \arx{0808.2096}.
+\bibitem{shock} S. Shenker and D. Stanford, Black holes and the butterfly effect (2013 preprint). \arx{1306.0622}.
+\bibitem{mem} K. Thorne, R. Price and D. Macdonald, eds., \emph{Black Holes: The Membrane Paradigm},
+\href{https://yalebooks.yale.edu/book/9780300037708/black-holes/}{Yale (1986)}.
+\bibitem{rays} Y. Décanini, A. Folacci and B. Raffaelli, Fine structure of high-energy absorption cross sections
+for black holes (2011). \arx{1104.3285}.
+\bibitem{cmb} D. Fixsen, The temperature of the cosmic microwave background (2009). \arx{0911.1955}.
+\bibitem{page} D. Page, Information in black hole radiation (1993). \arx{hep-th/9306083}.
+\bibitem{pen} G. Penington, Entanglement wedge reconstruction and the information paradox (2019 preprint).
+\arx{1905.08255}.
+\bibitem{aem} A. Almheiri, N. Engelhardt, D. Marolf and H. Maxfield, The entropy of bulk quantum fields and the
+entanglement wedge of an evaporating black hole (2019). \arx{1905.08762}.
+\bibitem{planck} Planck Collaboration, Planck 2018 results VI. Cosmological parameters (2020). \arx{1807.06209}.
+\bibitem{gh} G. Gibbons and S. Hawking, Cosmological event horizons, thermodynamics, and particle creation,
+\href{https://doi.org/10.1103/PhysRevD.15.2738}{Phys. Rev. D 15, 2738 (1977)}.
+\bibitem{nist} NIST, \href{https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf}{CODATA recommended values of the fundamental physical constants: 2022}.
+\bibitem{iau} E. Mamajek et al., IAU 2015 Resolution B3 on recommended nominal conversion constants for
+selected solar and planetary properties. \arx{1510.07674}.
+\bibitem{au} IAU, \href{https://www.iau.org/static/resolutions/IAU2012_English.pdf}{Resolution B2, Re-definition of the astronomical unit of length (2012)}.
+\end{thebibliography}
+\endgroup
+\end{document}
